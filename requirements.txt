@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-openai
+langchain-postgres
+langchain-text-splitters
+psycopg[binary]
+pypdf
+python-dotenv
