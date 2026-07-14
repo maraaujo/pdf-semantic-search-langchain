@@ -74,9 +74,6 @@ Exemplo:
 OPENAI_API_KEY=sua_chave_openai_aqui
 DATABASE_URL=postgresql+psycopg://postgres:postgres@localhost:5432/vectordb
 ```
-
-O arquivo `.env` não deve ser enviado para o GitHub, pois contém informações sensíveis.
-
 ---
 
 ### 4. Subir o PostgreSQL com Docker
